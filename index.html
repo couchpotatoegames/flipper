@@ -3037,11 +3037,9 @@
 
   function mzDraw(){
     mazeCtx.clearRect(0,0,MZ_W,MZ_H);
-    // field background
-    const bg = mazeCtx.createLinearGradient(0,0,0,MZ_H);
-    bg.addColorStop(0,'#4f6a28');
-    bg.addColorStop(1,'#344a1a');
-    mazeCtx.fillStyle=bg; mazeCtx.fillRect(0,0,MZ_W,MZ_H);
+    // background outside labyrinth
+    mazeCtx.fillStyle='#0b1020';
+    mazeCtx.fillRect(0,0,MZ_W,MZ_H);
     // soil patch under maze
     mazeCtx.fillStyle='#5a3f28';
     mazeCtx.fillRect(mzOffX-6, mzOffY-6, mzMap[0].length*mzTile+12, mzMap.length*mzTile+12);
