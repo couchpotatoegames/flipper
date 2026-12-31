@@ -3039,11 +3039,11 @@
     mazeCtx.clearRect(0,0,MZ_W,MZ_H);
     // field background
     const bg = mazeCtx.createLinearGradient(0,0,0,MZ_H);
-    bg.addColorStop(0,'#6b8f3a');
-    bg.addColorStop(1,'#4f6f2a');
+    bg.addColorStop(0,'#4f6a28');
+    bg.addColorStop(1,'#344a1a');
     mazeCtx.fillStyle=bg; mazeCtx.fillRect(0,0,MZ_W,MZ_H);
     // soil patch under maze
-    mazeCtx.fillStyle='#7a5838';
+    mazeCtx.fillStyle='#5a3f28';
     mazeCtx.fillRect(mzOffX-6, mzOffY-6, mzMap[0].length*mzTile+12, mzMap.length*mzTile+12);
 
     // maze
@@ -3064,7 +3064,7 @@
         mazeCtx.strokeRect(px+2,py+2,mzTile-4,mzTile-4);
       } else {
         // soil cell
-        mazeCtx.fillStyle = ((x+y)%2===0) ? "#8a6542" : "#7f5c3b";
+        mazeCtx.fillStyle = ((x+y)%2===0) ? "#6b4a30" : "#5f4129";
         mazeCtx.fillRect(px,py,mzTile,mzTile);
         if(c==="."){
           // small water drop

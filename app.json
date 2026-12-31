@@ -1,7 +1,7 @@
 {
   "id": "flipper",
   "name": "Arcade Hall",
-  "version": "0.6.10",
+  "version": "0.6.11",
   "type": "web-static",
   "entry": "index.html",
   "description": "Arcade-Halle mit Flipper, Backyard Attack und Last Potato.",
